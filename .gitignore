@@ -1,0 +1,16 @@
+.vercel
+
+node_modules
+.env
+
+
+smart-deal-key.json
+
+
+
+
+
+
+
+# DB_USER=concepUser
+# DB_PASSWORD=G6Nt8fJDKCdxqCik
